@@ -1,0 +1,26 @@
+*,
+*::before,
+*::after
+{
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+}
+
+.content{
+    max-width: 1000px;
+    margin:40px auto;
+    padding:20px;
+}
+
+h1,h2,h3{
+    font-family:'merriweather',serif;
+}
+.long-text{
+    column-count:3;
+column-gap:40px;
+column-rule: 1px solid #ccc;
+text-align: justify;
+}
